@@ -125,94 +125,135 @@
 }
 
 .inscrivez-vous {
-  width: 70%;
-  border: 1px solid;
-  border-radius: 8px;
-  background-color: #fafcbb;
-  padding: auto;
-  margin: auto;
+  width: 80%;
+  max-width: 800px;
+  border: none;
+  border-radius: 12px;
+  background-color: #ffffff;
+  padding: 40px;
+  margin: 40px auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  font-family: 'Roboto', sans-serif;
 }
 
 .inscrivez-vous > h1 {
-  font-weight: 500;
+  font-weight: 700;
   text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.inscrivez-vous > hr {
+  border: 0;
+  height: 3px;
+  background: #ffc800; /* KG Security Yellow */
+  width: 60px;
+  margin: 0 auto 30px auto;
 }
 
 .inscrivez-vous > p {
-  font-weight: 300;
+  font-weight: 400;
   text-align: center;
-  color: #000000;
-  font-size: 14;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
 }
 
 form div {
-  width: 90%;
+  width: 100%;
   display: flex;
   flex-direction: column;
-  min-height: 83px;
-  margin-top: 25px;
-  padding-left: 60px;
+  margin-bottom: 20px;
+  padding: 0;
 }
 
 form div > label {
-  margin-bottom: 7px;
+  margin-bottom: 8px;
   font-weight: 600;
+  color: #444;
+  font-size: 14px;
 }
 
-form div > input, form div > select, form div > textarea {
-  background: #fffffb;
-  border: none;
-  border-radius: 5px;
-  font-size: 16px;
-  font-weight: 500;
-  font-family: Montserrat, "sans-serif";
-  box-shadow: 0px 2px 2px 0px rgba(0,0,0,0.25);
+form div > input, 
+form div > select, 
+form div > textarea {
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 400;
+  font-family: 'Roboto', sans-serif;
+  color: #333;
+  transition: all 0.3s ease;
+  box-shadow: none;
 }
 
-form div > input, form div > select {
+form div > input, 
+form div > select {
   height: 50px;
-  padding-left: 10px;
+  padding: 0 15px;
+}
+
+form div > textarea {
+  height: 150px;
+  padding: 15px;
+  resize: vertical;
+}
+
+/* Nouveau style pour les placeholders plus clairs */
+form div > input::placeholder, 
+form div > textarea::placeholder {
+  color: #aaa; /* Gris clair */
+  opacity: 1;
+}
+
+form div > input:focus, 
+form div > select:focus, 
+form div > textarea:focus {
+  background: #fff;
+  border-color: #ffc800;
+  box-shadow: 0 0 0 3px rgba(255, 200, 0, 0.2);
+  outline: none;
 }
 
 form div > select {
   appearance: none;
-  background-size: 15px;
-  background-position: right 10px top 50%;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23333%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
   background-repeat: no-repeat;
-}
-
-form div > textarea {
-  height: 195px;
-  padding: 15px 0px 0px 10px;
-}
-
-form div > input::placeholder, form div > textarea::placeholder {
-  color: rgb(0, 0, 0);
-}
-
-form div > select:invalid {
-  color: rgb(0, 0, 0);
-}
-
-form div > select option {
-  background: white;
-  color: #303030;
+  background-position: right 15px top 50%;
+  background-size: 12px auto;
 }
 
 form div:last-child {
-  align-items:center;
-  margin-top: 20px;
+  align-items: center;
+  margin-top: 30px;
 }
 
 form button {
-  width: 450px;
-  max-width: 500px;
-  height: 60px;
+  width: 100%;
+  max-width: 300px;
+  height: 55px;
   font-weight: 700;
-  font-size: 28px;
-  background: rgb(255, 242, 0);
-  border: rgba(48, 48, 48, 0.5) solid 1px;
-  border-radius: 5px;
-  box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
-  color: #303030;
+  font-size: 18px;
+  background: #ffc800;
+  border: none;
+  border-radius: 30px;
+  color: #000;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+form button:hover {
+  background: #e6b400;
+  box-shadow: 0 5px 15px rgba(230, 180, 0, 0.4);
+  transform: translateY(-2px);
+}
+
+form button:active {
+  transform: translateY(0);
 }

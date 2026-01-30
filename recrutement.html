@@ -225,7 +225,11 @@
             40 ans pour suivre nos formations d'agents de sécurité. <br />
             Pour postuler, veuillez remplir le formulaire ci-dessous.
           </p>
-          <form action="/page-traitement-donnees" method="post">
+          <form
+            action="/send-recruitment"
+            method="POST"
+            enctype="multipart/form-data"
+          >
             <div>
               <label for="nom">Votre nom</label>
               <input
@@ -253,41 +257,27 @@
                 id="email"
                 name="email"
                 placeholder="monadresse@mail.com"
+                required
               />
             </div>
             <div>
-              <label for="down">Votre CV</label>
+              <label for="cv">Votre CV</label>
               <input
                 type="file"
-                id="docpicker"
+                id="cv"
+                name="cv"
                 accept=".doc,.docx,.pdf,.document"
                 required
               />
             </div>
             <div>
-              <label for="down">Votre Lettre de Motivation</label>
+              <label for="lettre">Votre Lettre de Motivation</label>
               <input
                 type="file"
-                id="docpicker"
+                id="lettre"
+                name="lettre"
                 accept=".doc,.docx,.pdf,.document"
                 required
-              />
-            </div>
-            <div>
-              <label for="down">Votre pièce d'identité</label>
-              <input
-                type="file"
-                id="docpicker"
-                accept=".doc,.docx,.pdf,.document"
-                required
-              />
-            </div>
-            <div>
-              <label for="down">Copie du diplôme</label>
-              <input
-                type="file"
-                id="docpicker"
-                accept=".doc,.docx,.pdf,.document"
               />
             </div>
             <div>
@@ -365,6 +355,39 @@
 
       <a href="#" class="scrollup">Scroll</a
       ><!-- end scroll to top of the page-->
+      <script>
+        document
+          .querySelector('form[action="/send-recruitment"]')
+          .addEventListener("submit", function (e) {
+            const fileInputs = this.querySelectorAll('input[type="file"]');
+            let totalSize = 0;
+            let isValid = true;
+
+            fileInputs.forEach((input) => {
+              if (input.files.length > 0) {
+                const fileSize = input.files[0].size;
+                const maxSize = 5 * 1024 * 1024; // 5MB
+
+                if (fileSize > maxSize) {
+                  alert(
+                    `Le fichier "${input.files[0].name}" est trop volumineux (Max 5 Mo).`,
+                  );
+                  isValid = false;
+                }
+                totalSize += fileSize;
+              }
+            });
+
+            if (!isValid) {
+              e.preventDefault(); // Annuler l'envoi
+            } else if (totalSize > 25 * 1024 * 1024) {
+              alert(
+                `La taille totale des fichiers (${(totalSize / 1024 / 1024).toFixed(2)} Mo) dépasse la limite de Google (25 Mo).`,
+              );
+              e.preventDefault();
+            }
+          });
+      </script>
     </div>
   </body>
 </html>
