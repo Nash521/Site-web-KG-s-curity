@@ -1,0 +1,218 @@
+.footer-dark {
+    padding:50px 0;
+    color:#f0f9ff;
+    background-color:#1e1e1fea;
+  }
+  
+  .footer-dark h3 {
+    margin-top:0;
+    margin-bottom:12px;
+    font-weight:bold;
+    font-size:16px;
+    color:#fff;
+  }
+  
+  .footer-dark ul {
+    padding:0;
+    list-style:none;
+    line-height:1.6;
+    font-size:14px;
+    margin-bottom:0;
+  }
+  
+  .footer-dark ul a {
+    color:inherit;
+    text-decoration:none;
+    opacity:0.6;
+  }
+  
+  .footer-dark ul a:hover {
+    opacity:0.8;
+  }
+  
+  @media (max-width:767px) {
+    .footer-dark .item:not(.social) {
+      text-align:center;
+      padding-bottom:20px;
+    }
+  }
+  
+  .footer-dark .item.text {
+    margin-bottom:36px;
+  }
+  
+  @media (max-width:767px) {
+    .footer-dark .item.text {
+      margin-bottom:0;
+    }
+  }
+  
+  .footer-dark .item.text p {
+    opacity:0.6;
+    margin-bottom:0;
+  }
+  
+  .footer-dark .item.social {
+    text-align:center;
+    color: #fff;
+  }
+  
+  @media (max-width:991px) {
+    .footer-dark .item.social {
+      text-align:center;
+      margin-top:20px;
+    }
+  }
+  
+  .footer-dark .item.social > a {
+    font-size:20px;
+    width:36px;
+    height:36px;
+    line-height:36px;
+    display:inline-block;
+    text-align:center;
+    border-radius:50%;
+    box-shadow:0 0 0 1px rgb(255, 255, 255);
+    margin:0 8px;
+    color:#fff;
+    opacity:0.75;
+  }
+  
+  .footer-dark .item.social > a:hover {
+    opacity:0.9;
+  }
+  
+  .footer-dark .copyright {
+    text-align:center;
+    padding-top:15px;
+    font-size:13px;
+    font-weight: bold;
+    color: #FFF;
+    opacity: 0.6;
+  }
+
+  #tiv {
+    margin: 0px;
+    width: 100%;
+    height: 43px;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    z-index: 20;
+    background-color: #000000;
+}
+.inf, .cad_inf {
+  background-color: orangered;
+  color: #FFF;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-family: 'Oswald', sans-serif;
+}
+.art
+{
+  text-align: justify;
+}
+.qui_sommes_nous
+{
+  background-color: rgba(225, 224, 223, 0.889);
+  padding: 20px;
+  margin-bottom: 20px;
+  height: 400px;
+}
+.active
+{
+  color: rgb(255, 200, 0);
+}
+
+.inscrivez-vous {
+  width: 70%;
+  border: 1px solid;
+  border-radius: 8px;
+  background-color: #fafcbb;
+  padding: auto;
+  margin: auto;
+}
+
+.inscrivez-vous > h1 {
+  font-weight: 500;
+  text-align: center;
+}
+
+.inscrivez-vous > p {
+  font-weight: 300;
+  text-align: center;
+  color: #000000;
+  font-size: 14;
+}
+
+form div {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  min-height: 83px;
+  margin-top: 25px;
+  padding-left: 60px;
+}
+
+form div > label {
+  margin-bottom: 7px;
+  font-weight: 600;
+}
+
+form div > input, form div > select, form div > textarea {
+  background: #fffffb;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: Montserrat, "sans-serif";
+  box-shadow: 0px 2px 2px 0px rgba(0,0,0,0.25);
+}
+
+form div > input, form div > select {
+  height: 50px;
+  padding-left: 10px;
+}
+
+form div > select {
+  appearance: none;
+  background-size: 15px;
+  background-position: right 10px top 50%;
+  background-repeat: no-repeat;
+}
+
+form div > textarea {
+  height: 195px;
+  padding: 15px 0px 0px 10px;
+}
+
+form div > input::placeholder, form div > textarea::placeholder {
+  color: rgb(0, 0, 0);
+}
+
+form div > select:invalid {
+  color: rgb(0, 0, 0);
+}
+
+form div > select option {
+  background: white;
+  color: #303030;
+}
+
+form div:last-child {
+  align-items:center;
+  margin-top: 20px;
+}
+
+form button {
+  width: 450px;
+  max-width: 500px;
+  height: 60px;
+  font-weight: 700;
+  font-size: 28px;
+  background: rgb(255, 242, 0);
+  border: rgba(48, 48, 48, 0.5) solid 1px;
+  border-radius: 5px;
+  box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+  color: #303030;
+}
